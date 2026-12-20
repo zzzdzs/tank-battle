@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>坦克大战 · Tank Battle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <h1 class="logo">坦克大战 <span>TANK BATTLE</span></h1>
+      <div class="hud">
+        <div class="stat"><span class="label">得分</span><span class="value" id="score">0</span></div>
+        <div class="stat"><span class="label">关卡</span><span class="value" id="level">1</span></div>
+        <div class="stat"><span class="label">敌军</span><span class="value" id="enemies">0</span></div>
+        <div class="stat"><span class="label">生命</span><span class="value" id="lives">3</span></div>
+      </div>
+      <div class="buttons">
+        <button id="btn-sound" title="声音开关">🔊</button>
+        <button id="btn-pause" title="暂停/继续">⏸</button>
+        <button id="btn-restart" title="重新开始">↻</button>
+      </div>
+    </header>
+
+    <div class="stage">
+      <canvas id="game" width="600" height="600"></canvas>
+      <div class="overlay" id="overlay">
+        <div class="overlay-title" id="overlay-title"></div>
+        <div class="overlay-sub" id="overlay-sub"></div>
+      </div>
+    </div>
+
+    <footer class="controls">
+      <span><b>WASD / 方向键</b> 移动</span>
+      <span><b>空格</b> 射击</span>
+      <span><b>P</b> 暂停</span>
+      <span><b>M</b> 声音</span>
+      <span><b>Enter</b> 开始</span>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
